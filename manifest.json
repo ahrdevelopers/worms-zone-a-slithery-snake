@@ -1,0 +1,12 @@
+{
+    "short_name": "WormsZone",
+    "name": "Worms Zone - Slither Snake",
+    "icons": [{
+        "src": "images/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png"
+    }],
+    "start_url": "index.html",
+    "display": "fullscreen",
+    "orientation": "landscape"
+}
